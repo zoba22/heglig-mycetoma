@@ -18,3 +18,8 @@
 - Fungus: Madurella mycetomatis
 - Target Protein: CYP51
 - Function: يصنع جدار الفطر، لو وقفناهو الفطر بموت
+## اختبار هل ينفع دواء
+- Diosgenin Weight: 414.6
+- Less than 500: Yes
+- Lipinski Rule: Pass
+- Result: ينفع يكون دواء
